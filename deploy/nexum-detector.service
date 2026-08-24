@@ -1,0 +1,14 @@
+[Unit]
+Description=Nexum burst detector
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/opt/nexum
+EnvironmentFile=-/etc/nexum.env
+ExecStart=/opt/nexum/.venv/bin/python -m nexum.detector
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
