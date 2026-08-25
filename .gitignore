@@ -8,3 +8,4 @@ state/
 .mypy_cache/
 .pytest_cache/
 *.egg-info/
+compose.override.yml
